@@ -2,6 +2,7 @@
 
 ## Beginning MEAN STACK
 * https://hackhands.com/how-to-get-started-on-the-mean-stack/
+* https://github.com/meanjs/mean
 
 ## Login and authentication:
 * http://www.sitepoint.com/user-authentication-mean-stack/
@@ -12,3 +13,4 @@
 * https://docs.mongodb.org/getting-started/
 * http://code.tutsplus.com/tutorials/getting-started-with-mongodb-part-1--net-22879
 * [RoboMongo](https://robomongo.org/)
+
